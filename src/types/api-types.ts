@@ -40,9 +40,9 @@ export type SearchProductsResponse = AllProductsResponse & {
 export type SearchProductsRequest = {
     price: number;
     page: number;
-    category: number;
-    search: number;
-    sort: number;
+    category: string;
+    search: string;
+    sort: string;
 };
 
 export type ProductResponse = {
