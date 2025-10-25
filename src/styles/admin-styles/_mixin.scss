@@ -1,0 +1,72 @@
+// mixin.scss
+
+// Heading মিক্সিন
+@mixin heading($spacing: 3px, $weight: 300, $case: uppercase) {
+  letter-spacing: $spacing;
+  font-weight: $weight;
+  text-transform: $case;
+}
+
+// Flexbox মিক্সিন
+@mixin flex(
+  $dir: row,
+  $justifyContent: center,
+  $alignItems: center,
+  $gap: 1rem
+) {
+  display: flex;
+  flex-direction: $dir;
+  justify-content: $justifyContent;
+  align-items: $alignItems;
+  gap: $gap;
+}
+
+// Grid মিক্সিন
+@mixin grid($col: 1fr, $gap: 1rem, $row: unset) {
+  display: grid;
+  grid-template-columns: $col;
+  grid-template-rows: $row;
+  gap: $gap;
+}
+
+// Input স্টাইল মিক্সিন
+@mixin inputStyle(
+  $w: 100%, 
+  $p: 1rem, 
+  $bgColor: inherit, 
+  $border: none
+) {
+  padding: $p;
+  border: $border;
+  background-color: $bgColor;
+  width: $w;
+  outline: none;
+}
+
+// Absolute Centering মিক্সিন
+@mixin posCenter {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+// Square মাপের মিক্সিন
+@mixin square($s: 1rem) {
+  height: $s;
+  width: $s;
+}
+
+// Base Shadow মিক্সিন
+@mixin baseShadow() {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.384);
+}
+
+@mixin btn($p: 0.5rem 1rem, $bg, $color) {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  padding: $p;
+  background-color: $bg;
+  color: $color;
+}
